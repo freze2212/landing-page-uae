@@ -1307,16 +1307,6 @@
     "messenger_url": "https://www.gg8858.com/?id=580463217",
     "telegram_url": "https://www.gg8858.com/?id=580463217"
   },
-  "gg88usd.com": {
-    "main_url": "https://gg8824.com/?id=574411843",
-    "messenger_url": "https://gg8824.com/?id=574411843",
-    "telegram_url": "https://gg8824.com/?id=574411843"
-  },
-  "www.gg88usd.com": {
-    "main_url": "https://gg8824.com/?id=574411843",
-    "messenger_url": "https://gg8824.com/?id=574411843",
-    "telegram_url": "https://gg8824.com/?id=574411843"
-  },
   "gg886.bio": {
     "main_url": "https://www.gg8842.com/?id=580463217",
     "messenger_url": "https://www.gg8842.com/?id=580463217",
@@ -1326,5 +1316,15 @@
     "main_url": "https://www.gg8842.com/?id=580463217",
     "messenger_url": "https://www.gg8842.com/?id=580463217",
     "telegram_url": "https://www.gg8842.com/?id=580463217"
+  },
+  "gg88usd.com": {
+    "main_url": "https://www.gg8842.com/?id=574411843",
+    "messenger_url": "https://www.gg8842.com/?id=574411843",
+    "telegram_url": "https://www.gg8842.com/?id=574411843"
+  },
+  "www.gg88usd.com": {
+    "main_url": "https://www.gg8842.com/?id=574411843",
+    "messenger_url": "https://www.gg8842.com/?id=574411843",
+    "telegram_url": "https://www.gg8842.com/?id=574411843"
   }
 }
